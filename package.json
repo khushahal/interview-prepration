@@ -1,0 +1,46 @@
+{
+  "name": "dsa-problem-solving",
+  "version": "1.0.0",
+  "description": "A comprehensive collection of Data Structures and Algorithms problems, JavaScript implementations, and system design patterns for interview preparation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "run:array": "node src/dsa-problemsolving/bestTimeToSellStock.js",
+    "run:dp": "node src/dsa-problemsolving/pattern/dp/coin.js",
+    "run:linkedlist": "node src/dsa-problemsolving/pattern/linkedlist/LinkedList.js",
+    "run:memoization": "node src/Javascript/memoization.js",
+    "run:polyfill": "node src/pollyfill/deepClone.js",
+    "run:all": "node scripts/run-all.js"
+  },
+  "keywords": [
+    "data-structures",
+    "algorithms",
+    "javascript",
+    "interview-prep",
+    "problem-solving",
+    "dsa",
+    "leetcode",
+    "coding-interview"
+  ],
+  "author": "Khushahal Sharma",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "eslintConfig": {
+    "env": {
+      "node": true,
+      "es2021": true
+    },
+    "extends": ["eslint:recommended"],
+    "parserOptions": {
+      "ecmaVersion": "latest",
+      "sourceType": "module"
+    }
+  }
+}
